@@ -1,0 +1,12 @@
+streamlit
+pandas
+plotly
+sentence-transformers
+chromadb
+yfinance
+beautifulsoup4
+requests
+numpy
+lxml
+html5lib
+groq
